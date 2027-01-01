@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "سَمت | دستیار نقشه‌برداری",
+  "short_name": "سَمت",
+  "description": "ابزارهای محاسبات مهندسی نقشه‌برداری، GIS، LandXML و Mini CAD",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f9fd",
+  "theme_color": "#6744ed",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

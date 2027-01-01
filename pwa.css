@@ -1,0 +1,16 @@
+/* Standalone mobile web shell and iOS controls. App calculations keep their existing UI. */
+@supports (-webkit-touch-callout: none) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea {
+    font-size: max(16px, 1rem) !important;
+  }
+}
+.pwa-settings-note{font-size:.8rem;color:var(--muted);line-height:1.75}
+.pwa-settings-status{font-size:.84rem;color:var(--purple);font-weight:700;margin:8px 0}
+.pwa-export-overlay{position:fixed;z-index:100020;inset:0;display:grid;place-items:end center;background:#0f172a75;padding:10px;padding-bottom:max(12px,env(safe-area-inset-bottom));}
+.pwa-export-panel{width:min(100%,500px);border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 12px 40px #0f172a33;display:grid;gap:12px;max-height:90dvh;overflow:auto;}
+.pwa-export-panel h2{font-size:1.1rem}.pwa-export-panel .pwa-file-name{overflow-wrap:anywhere;direction:ltr;text-align:start;color:var(--muted);font-size:.85rem}
+.pwa-export-panel .pwa-export-link{display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:46px}
+.pwa-export-panel button{min-height:44px}
+.pwa-export-panel .pwa-export-status{font-size:.8rem;color:var(--muted)}
+@media (orientation:landscape){main:not(.gis-main){padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right));}}
+[data-pwa-update][hidden],[data-pwa-install][hidden]{display:none!important}
